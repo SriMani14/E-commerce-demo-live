@@ -2,11 +2,11 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>E-commerce shop in plain PHP – project summary</title>
+<title>Plain PHP projects – E-commerce shop and job portal</title>
 <style>
 @page{size:A4;margin:0}
 *{box-sizing:border-box}
-body{margin:0;height:297mm;display:flex;flex-direction:column;font:10pt/1.38 "Segoe UI",Arial,sans-serif;color:#16120f;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;font:10pt/1.38 "Segoe UI",Arial,sans-serif;color:#16120f;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .top{background:#ff6a2b;padding:9mm 16mm 6mm}
 h1{font:800 24pt/1.1 "Segoe UI",Arial,sans-serif;margin:0 0 6px}
 .sub{font-size:11.5pt;margin:0 0 12px;max-width:150mm}
@@ -42,13 +42,26 @@ li{margin-bottom:2px}
 .flow b{display:block;font-size:10pt}
 .foot{background:#16120f;color:#fff;padding:4mm 16mm;font-size:9.5pt;display:flex;justify-content:space-between}
 .foot a{color:#ffb38f}
+.page{height:297mm;display:flex;flex-direction:column;overflow:hidden;break-after:page}
+.page:last-child{break-after:auto}
+.top.js{background:#f7df1e}
+.top.js h1{font-size:20.5pt;white-space:nowrap}
+.top.js .chips span.hl{background:#fff;color:#16120f;border:1.5px solid #16120f;padding:1px 9px}
+.steps .first.js{background:#fffbd6}
+.steps .first.js i{background:#f7df1e;border-color:#16120f}
+pre{margin:4px 0 0;background:#16120f;color:#f3efe9;border-radius:8px;padding:8px 12px;font:8.6pt/1.45 Consolas,monospace;white-space:pre}
+pre .c{color:#9a918a}pre .k{color:#f7df1e}pre .s{color:#ffb38f}
+.note{font-size:9pt;color:#5b524c;margin:5px 0 0}
+.files{display:grid;grid-template-columns:42mm 1fr;gap:3px 4mm;font-size:9.5pt}
+.files code{font:600 9.5pt Consolas,monospace}
 </style>
 </head>
 <body>
+<section class="page">
 <div class="top">
   <h1>E-commerce shop in plain PHP</h1>
   <p class="sub">A complete online shop with a shopper side and an admin side, built without a framework using PHP, MySQL and JavaScript, and hosted live.</p>
-  <div class="chips"><span>PHP 8</span><span>MySQL</span><span>JavaScript + jQuery AJAX</span><span>Bootstrap 5</span><span>InfinityFree hosting</span></div>
+  <div class="chips"><span>PHP 8</span><span>MySQL</span><span>JavaScript + AJAX</span><span>Bootstrap 5</span><span>InfinityFree hosting</span></div>
 </div>
 
 <div class="main">
@@ -111,6 +124,78 @@ li{margin-bottom:2px}
   </div>
 </div>
 
-<div class="foot"><span>E-commerce shop · plain PHP, MySQL and JavaScript</span><a href="http://ecommerce-demo-app.site.je/portfolio/index.html">See the full portfolio page</a></div>
+<div class="foot"><span>E-commerce shop · plain PHP, MySQL and JavaScript</span><span>Page 2: job portal in vanilla JavaScript &rarr;</span></div>
+</section>
+
+<section class="page">
+<div class="top js">
+  <h1>Job portal in plain PHP and vanilla JavaScript</h1>
+  <p class="sub">A job site where employees register with a profile picture and resume, employers post jobs, and job seekers search listings. Built without a framework, and all of its JavaScript is vanilla: no jQuery or other JavaScript library on any page.</p>
+  <div class="chips"><span>PHP 8</span><span>MySQL</span><span class="hl">Vanilla JavaScript &middot; no jQuery</span><span>Bootstrap 5</span><span>GitHub</span></div>
+</div>
+
+<div class="main">
+  <div class="sec">
+    <h2>How to view this project</h2>
+    <div class="steps">
+      <div class="first js"><i>1</i><div><b>Open the main vanilla JavaScript page first</b>The employee profile editor: loads and saves the profile with the Fetch API.<br><a href="https://github.com/SriMani14/Employee-Portal-Demo/blob/main/empedit.php">github.com/SriMani14/Employee-Portal-Demo/blob/main/empedit.php</a></div></div>
+      <div><i>2</i><div><b>Then browse the full repository</b>Every page of the job portal; none of them load a JavaScript library.<br><a href="https://github.com/SriMani14/Employee-Portal-Demo">github.com/SriMani14/Employee-Portal-Demo</a></div></div>
+    </div>
+    <p class="note">This project runs on a local PHP and MySQL server and isn't hosted live; the code is on GitHub.</p>
+  </div>
+
+  <div class="sec">
+    <h2>Vanilla JavaScript in empedit.php</h2>
+    <pre><span class="c">// Save the profile and its files without reloading the page</span>
+form.<span class="k">addEventListener</span>(<span class="s">'submit'</span>, function (e) {
+    e.preventDefault();
+    var fileError = validateFiles();           <span class="c">// type and size checked in the browser</span>
+    if (fileError) { showMessage(fileError, false); return; }
+
+    <span class="k">fetch</span>(API, { method: <span class="s">'POST'</span>, body: <span class="k">new FormData</span>(form), credentials: <span class="s">'same-origin'</span> })
+        .then(function (res) { return res.<span class="k">json</span>(); })
+        .then(function (data) { showMessage(data.message, data.success); });
+});</pre>
+  </div>
+
+  <div class="sec two">
+    <div>
+      <h2>What the JavaScript does</h2>
+      <ul>
+        <li>Loads the employee's profile from a PHP JSON endpoint with fetch() and fills the form</li>
+        <li>Sends form fields, photo and resume together with FormData, without reloading the page</li>
+        <li>Checks file type and size before upload: JPG/PNG up to 2 MB, PDF/DOC/DOCX up to 5 MB</li>
+        <li>Shows a live preview of a new profile picture with URL.createObjectURL</li>
+        <li>Disables the button while saving and shows the server's success or error message</li>
+        <li>Registration and job-posting forms checked with getElementById and addEventListener</li>
+      </ul>
+    </div>
+    <div>
+      <h2>PHP and MySQL side</h2>
+      <ul>
+        <li>Employee registration with profile picture and resume upload</li>
+        <li>Login and sign-up with sessions; the profile endpoint checks the logged-in user</li>
+        <li>Employers post jobs; job search by title, location and experience</li>
+        <li>mysqli prepared statements for searches and profile updates</li>
+        <li>Uploads checked again on the server for type and size</li>
+        <li>Database password kept in a config file that isn't committed to git</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2>Where to look in the code</h2>
+    <div class="files">
+      <code>empedit.php</code><span>Profile editor: vanilla JavaScript front end and its JSON endpoint</span>
+      <code>search_listing.php</code><span>Job search with filters and prepared statements</span>
+      <code>post_job.php</code><span>Employer job posting form, checked in vanilla JavaScript</span>
+      <code>emp.php</code><span>Employee registration with photo and resume upload, checked in vanilla JavaScript</span>
+      <code>login.php, signin.php</code><span>Login and sign-up</span>
+    </div>
+  </div>
+</div>
+
+<div class="foot"><span>Job portal · plain PHP, MySQL and vanilla JavaScript</span><a href="https://github.com/SriMani14/Employee-Portal-Demo">github.com/SriMani14/Employee-Portal-Demo</a></div>
+</section>
 </body>
 </html>

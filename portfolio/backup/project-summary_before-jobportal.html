@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>E-commerce shop in plain PHP – project summary</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+body{margin:0;height:297mm;display:flex;flex-direction:column;font:10pt/1.38 "Segoe UI",Arial,sans-serif;color:#16120f;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.top{background:#ff6a2b;padding:9mm 16mm 6mm}
+h1{font:800 24pt/1.1 "Segoe UI",Arial,sans-serif;margin:0 0 6px}
+.sub{font-size:11.5pt;margin:0 0 12px;max-width:150mm}
+.chips span{display:inline-block;background:#16120f;color:#fff;border-radius:20px;padding:2px 10px;margin:0 4px 4px 0;font-size:9pt;font-weight:600}
+.main{padding:5mm 16mm 0;flex:1}
+h2{font:700 12.5pt/1.2 "Segoe UI",Arial,sans-serif;margin:0 0 6px;padding-bottom:4px;border-bottom:2px solid #16120f}
+.sec{margin-bottom:3.5mm}
+.links{display:grid;grid-template-columns:1fr;gap:5px}
+.links div{display:grid;grid-template-columns:34mm 1fr}
+.links b{font-weight:600}
+a{color:#2b3fe0;text-decoration:none;font-weight:600}
+.steps{display:grid;gap:2mm}
+.steps>div{display:grid;grid-template-columns:9mm 1fr;gap:3mm;align-items:start}
+.steps i{font:800 13pt/9mm "Segoe UI",Arial,sans-serif;font-style:normal;text-align:center;width:9mm;height:9mm;border-radius:50%;border:1.5px solid #16120f}
+.steps .first i{background:#ff6a2b;border-color:#ff6a2b}
+.steps .first{background:#fff1ea;border-radius:8px;padding:6px 8px;margin:0 -8px}
+.steps b{display:block;font-size:10.5pt}
+.creds{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+.card{border:1.5px solid #16120f;border-radius:8px;padding:8px 12px}
+.card h3{margin:0 0 4px;font-size:11pt}
+.card p{margin:2px 0}
+.card code{font:600 10.5pt Consolas,monospace}
+.card small{color:#5b524c;font-size:9pt}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8mm}
+ul{margin:0;padding-left:16px}
+li{margin-bottom:2px}
+.figs{display:grid;grid-template-columns:repeat(4,1fr);gap:4mm;margin-bottom:3mm}
+.figs b{display:block;font:800 20pt/1 "Segoe UI",Arial,sans-serif;color:#e85a1c}
+.figs span{font-size:9pt;color:#5b524c}
+.flow{display:grid;grid-template-columns:repeat(6,1fr);gap:3mm;font-size:9pt}
+.flow div{border-top:4px solid #ff6a2b;padding-top:4px}
+.flow div.a{border-color:#2b3fe0}
+.flow b{display:block;font-size:10pt}
+.foot{background:#16120f;color:#fff;padding:4mm 16mm;font-size:9.5pt;display:flex;justify-content:space-between}
+.foot a{color:#ffb38f}
+</style>
+</head>
+<body>
+<div class="top">
+  <h1>E-commerce shop in plain PHP</h1>
+  <p class="sub">A complete online shop with a shopper side and an admin side, built without a framework using PHP, MySQL and JavaScript, and hosted live.</p>
+  <div class="chips"><span>PHP 8</span><span>MySQL</span><span>JavaScript + jQuery AJAX</span><span>Bootstrap 5</span><span>InfinityFree hosting</span></div>
+</div>
+
+<div class="main">
+  <div class="sec">
+    <h2>How to view this project</h2>
+    <div class="steps">
+      <div class="first"><i>1</i><div><b>Start with the portfolio page</b>It explains the whole project: features, order flow, tech stack and database.<br><a href="http://ecommerce-demo-app.site.je/portfolio/index.html">ecommerce-demo-app.site.je/portfolio/index.html</a></div></div>
+      <div><i>2</i><div><b>Then open the live shop</b>Browse as a visitor, then log in as a shopper with the account below.<br><a href="http://ecommerce-demo-app.site.je/u.php">ecommerce-demo-app.site.je/u.php</a></div></div>
+      <div><i>3</i><div><b>Then try the admin side</b>Log in on the same page with the admin account below.<br><a href="http://ecommerce-demo-app.site.je/login.php">ecommerce-demo-app.site.je/login.php</a></div></div>
+      <div><i>4</i><div><b>Read the source code</b>The full PHP code is public on GitHub; the htdocs folder holds every page of the shop and admin panel.<br><a href="https://github.com/SriMani14/E-commerce-demo-live/tree/main/htdocs">github.com/SriMani14/E-commerce-demo-live/tree/main/htdocs</a></div></div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2>Demo logins</h2>
+    <div class="creds">
+      <div class="card"><h3>Shopper</h3><p>Username: <code>Srimani14</code></p><p>Password: <code>Srimani@123</code></p><small>Or create your own account on the sign-up page.</small></div>
+      <div class="card"><h3>Admin</h3><p>Username: <code>admin</code></p><p>Password: <code>123</code></p><small>Single admin account; admin sign-up isn't available.</small></div>
+    </div>
+  </div>
+
+  <div class="sec two">
+    <div>
+      <h2>Shopper side</h2>
+      <ul>
+        <li>Browse by category and sub-category, search products</li>
+        <li>Product page with stock, star ratings and reviews</li>
+        <li>Cart with quantities, and favorites</li>
+        <li>Coupons: percentage or fixed, with minimum order, dates and usage limits</li>
+        <li>Place order with stock check; order history, print view and CSV download</li>
+        <li>Sign up, login, forgot password, account details</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Admin side</h2>
+      <ul>
+        <li>Dashboard for products, categories, coupons and orders</li>
+        <li>Categories and sub-categories: add, edit, delete, search, pagination</li>
+        <li>Products with image upload (type and size checked)</li>
+        <li>Coupons with usage tracking</li>
+        <li>Orders filtered by order and payment status; customer order history</li>
+        <li>Update status (pending, delivered, rejected; paid, pending); product CSV export</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2>Under the hood</h2>
+    <div class="figs">
+      <div><b>46</b><span>PHP pages</span></div>
+      <div><b>11</b><span>MySQL tables</span></div>
+      <div><b>26</b><span>pages using AJAX</span></div>
+      <div><b>2</b><span>roles</span></div>
+    </div>
+    <ul>
+      <li>mysqli prepared statements for user input; passwords hashed with password_hash</li>
+      <li>Admin pages protected by session checks; uploads folder blocks scripts</li>
+      <li>One config file holds the database settings for local and live hosting</li>
+    </ul>
+  </div>
+</div>
+
+<div class="foot"><span>E-commerce shop · plain PHP, MySQL and JavaScript</span><a href="http://ecommerce-demo-app.site.je/portfolio/index.html">See the full portfolio page</a></div>
+</body>
+</html>
