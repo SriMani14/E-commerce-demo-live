@@ -1,0 +1,51 @@
+HOW TO PUT THIS SHOP ONLINE  (website: InfinityFree, database: Aiven MySQL)
+==========================================================================
+
+Folders here:
+  htdocs\      -> everything that goes on the website (upload its CONTENTS)
+  database\    -> ecommerce_db_aiven.sql  (import into Aiven; never upload to htdocs)
+                  ecommerce_db.sql        (normal version, for phpMyAdmin hosts)
+
+A. CREATE THE AIVEN DATABASE
+   1. Sign up at https://aiven.io -> Create service -> MySQL -> Free plan
+      -> pick a region close to your users -> Create. Wait until "Running".
+   2. Service page -> Overview -> Connection information. Note:
+      Host, Port, User (avnadmin), Password, Database name (defaultdb).
+   3. Click "CA certificate" -> Download -> save it as   htdocs\ca.pem
+
+B. IMPORT THE DATA (MySQL Workbench, already installed on this PC)
+   1. Workbench -> "+" new connection:
+        Hostname = Aiven Host, Port = Aiven Port, Username = avnadmin
+        Password -> "Store in Vault" -> Aiven password
+        SSL tab -> Use SSL = Require, SSL CA File = htdocs\ca.pem
+      -> Test Connection -> OK.
+   2. Open the connection -> Server -> Data Import
+        "Import from Self-Contained File" -> database\ecommerce_db_aiven.sql
+        Default Target Schema -> defaultdb -> Start Import.
+   3. Refresh schemas: defaultdb should list 11 tables starting with "e".
+
+C. EDIT htdocs\db.php  (only this file)
+   - $dbserver, $dbport, $dbusername, $dbpassword, $dbase = values from A2
+   - Change ADMIN_PASS to your own admin password.
+
+D. UPLOAD TO INFINITYFREE
+   - infinityfree.com -> create account + free subdomain.
+   - Online File Manager (or FileZilla: Server -> Force showing hidden files)
+   - Open server folder "htdocs", delete the default files.
+   - Upload EVERYTHING inside local htdocs\  (incl. .htaccess, ca.pem, uploads\).
+
+E. TEST
+   1. https://YOURSITE.infinityfreeapp.com/dbtest.php
+        green "Connected to Aiven", Tables found: 11  -> good.
+        DELETE dbtest.php from the server afterwards.
+   2. https://YOURSITE.infinityfreeapp.com -> shop; sign up, log in, order.
+   3. /login.php -> admin + your ADMIN_PASS -> add a product with an image.
+
+   If dbtest.php says "Not connected" with a timeout / "Connection refused"
+   while Workbench connects fine from your PC, the host is blocking outgoing
+   connections to Aiven's port. Then use the host's own MySQL instead
+   (database\ecommerce_db.sql) or a host that allows remote MySQL.
+
+F. BACKUPS
+   - Workbench -> Server -> Data Export (database)
+   - Download htdocs/uploads (product images added online)

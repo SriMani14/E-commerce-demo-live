@@ -1,0 +1,140 @@
+
+.content-area {
+    padding: 20px;
+}
+
+
+@media (min-width: 992px) {
+    .col-lg-4 {
+        max-width: 33.3333% !important;
+        flex: 0 0 33.3333% !important;
+    }
+}
+
+
+.content-area .row > div {
+    padding: 12px !important;
+}
+
+#fp {
+    text-align: center;
+    margin: 20px 0 30px;
+    font-size: 42px;
+    font-weight: 800;
+    color: #222;
+    letter-spacing: 1px;
+    position: relative;
+}
+
+
+#fp::after {
+    content: "";
+    width: 350px;
+    height: 4px;
+    background: #ff4d4f;
+    display: block;
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+
+.product-card {
+    background: #ffffff;
+    border-radius: 14px;
+    overflow: hidden;
+    min-height: 360px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+    transition: all 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 14px 28px rgba(0,0,0,0.2);
+}
+
+.product-img-wrapper {
+    position: relative;
+    height: 220px;
+    background: #f7f7f7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-img-wrapper img {
+    width: 85%;
+    height: 85%;
+    object-fit: contain;
+}
+
+.top-left-icon {
+    position: absolute;
+    top: -100px;
+    
+    left: 330px;
+    font-size: 26px;
+    color: #ff4d4f;
+    background: #ffffff;
+    border-radius: 50%;
+    padding: 6px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+    z-index: 10;
+    transition: transform 0.2s ease;
+}
+
+.top-left-icon:hover {
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+.top-left-icon.active {
+    color: #ff1f1f;
+
+}
+
+.card-body {
+    padding: 16px;
+    text-align: center;
+}
+
+.product-name {
+    font-size: 18px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 6px;
+}
+
+.card-text s {
+    color: #888;
+    font-size: 14px;
+}
+
+.discount {
+    color: #28a745;
+    font-weight: 700;
+}
+
+.discount-price {
+    font-size: 14px;
+    font-weight: 600;
+    color: #555;
+    margin-top: 5px;
+}
+
+.total-price {
+    font-size: 18px;
+    font-weight: 800;
+    color: #000;
+    margin-top: 6px;
+}
+
+.quantity {
+    margin-top: auto;
+    font-size: 14px;
+    font-weight: 700;
+    color: #d90429;
+    background: #ffe6e6;
+    padding: 6px 10px;
+    border-radius: 6px;
+    display: inline-block;
+}

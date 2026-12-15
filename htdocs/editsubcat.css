@@ -1,0 +1,127 @@
+/* ---------- General Page Styling ---------- */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    margin: 20px;
+    color: #333;
+}
+
+h2 {
+    color: #0277bd;
+}
+
+label {
+    font-weight: bold;
+}
+
+input[type="text"], select {
+    width: 300px;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+input[readonly] {
+    background-color: #eee;
+}
+
+/* ---------- Buttons ---------- */
+button, input[type="button"] {
+    padding: 8px 15px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    color: #fff;
+    font-weight: bold;
+    transition: background-color 0.3s, opacity 0.3s;
+}
+
+/* Save button - green */
+button.saveBtn, #saveBtn {
+    background-color: #4caf50;
+}
+
+button.saveBtn:hover, #saveBtn:hover {
+    background-color: #45a049;
+}
+
+/* Delete button - red */
+button.deleteBtn {
+    background-color: #f44336;
+}
+
+button.deleteBtn:hover {
+    background-color: #e53935;
+}
+
+a {
+    text-decoration: none;
+    color: #0277bd;
+    margin-left: 10px;
+}
+
+/* ---------- Message / Notification Box ---------- */
+#message {
+    position: fixed;       /* float above all content */
+    top: 20px;
+    right: 20px;
+    min-width: 250px;
+    max-width: 350px;
+    padding: 15px 20px;
+    border-radius: 5px;
+    font-size: 14px;
+    color: #fff;
+    background-color: #0277bd;
+    border: 1px solid #0277bd;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    display: none;
+    z-index: 99999;        /* very high to be above nav */
+    opacity: 0;
+    transition: opacity 0.5s, transform 0.5s;
+}
+
+/* Success message */
+#message.success {
+    background-color: #4caf50;
+    border-color: #388e3c;
+}
+
+/* Error message */
+#message.error {
+    background-color: #f44336;
+    border-color: #c62828;
+}
+
+/* Show / Hide animations */
+#message.show {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+#message.hide {
+    opacity: 0;
+    transform: translateY(-20px);
+}
+/* Offset content to appear next to fixed sidebar */
+#content {
+    margin-left: 240px; /* slightly more than sidebar width for spacing */
+    padding: 20px;
+    background-color: #f5f5f5; /* optional */
+    min-height: 100vh; /* make content span full height */
+}
+@media (max-width: 768px) {
+    #sidebarMenu {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+
+    #content {
+        margin-left: 0;
+    }
+}

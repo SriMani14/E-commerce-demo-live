@@ -1,0 +1,257 @@
+
+        /* ---------------- GLOBAL PAGE ---------------- */
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: #f2f3f7;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* ---------------- PAGE CONTAINER ---------------- */
+        #div {
+            margin-bottom: 15px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 12px;
+        }
+
+        /* ---------------- LABELS ---------------- */
+        label {
+            font-size: 16px;
+            font-weight: 600;
+            color: #34495e;
+        }
+
+        /* ---------------- FILTER INPUTS ---------------- */
+        #indate,
+        #enddate {
+            padding: 6px 10px;
+            font-size: 14px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        #pending_submit,
+        #pending_clear {
+            padding: 7px 14px;
+            font-size: 13px;
+            font-weight: bold;
+            border-radius: 6px;
+            border: none;
+            background: #3498db;
+            color: white;
+            cursor: pointer;
+        }
+
+        #pending_submit:hover,
+        #pending_clear:hover {
+            background: #1f78b4;
+        }
+
+        /* ---------------- ORDER FILTER BUTTONS ---------------- */
+        button {
+            padding: 8px 14px;
+            font-size: 14px;
+            font-weight: bold;
+            border-radius: 6px;
+            background: #3498db;
+            border: none;
+            color: white;
+            cursor: pointer;
+            transition: 0.25s ease;
+        }
+
+        #pending {
+            background: #3498db;
+        }
+
+        #pending:hover {
+            background: #1f78b4;
+        }
+
+        #complete {
+            background: #2ecc71;
+        }
+
+        #complete:hover {
+            background: #27ae60;
+        }
+
+        /* ---------------- ORDER CARD ---------------- */
+        #cointainer {
+            margin-top: 10px;
+        }
+
+        .order-card {
+            background: white;
+            border-radius: 10px;
+            padding: 18px;
+            margin-bottom: 15px;
+            box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.08);
+            border-left: 5px solid #3498db;
+        }
+
+        /* ---------------- ORDER HEADINGS ---------------- */
+        .order-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .order-header h3 {
+            font-size: 18px;
+            margin: 0;
+        }
+
+        .order-header h5 {
+            font-size: 14px;
+            color: #555;
+            margin: 5px 0 10px;
+        }
+
+        /* ---------------- TABLE ---------------- */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        table th {
+            background: #ffe7e7;
+            font-size: 14px;
+            padding: 10px;
+        }
+
+        table td {
+            font-size: 14px;
+            padding: 10px;
+            border-bottom: 1px solid #eee;
+        }
+
+        table tr:hover {
+            background: #fafafa;
+        }
+
+        table img {
+            width: 60px;
+            height: 60px;
+            border-radius: 6px;
+            object-fit: cover;
+        }
+
+        /* ---------------- STATUS BADGES ---------------- */
+        .status-badge {
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+            color: white;
+            text-transform: capitalize;
+        }
+
+        .status-pending {
+            background: #f39c12;
+        }
+
+        .status-delivered {
+            background: #2ecc71;
+        }
+
+        .status-cancelled {
+            background: #e74c3c;
+        }
+
+        /* ---------------- BUTTONS (INSIDE CARD) ---------------- */
+        .order-btn {
+            padding: 8px 15px;
+            font-size: 13px;
+            border-radius: 6px;
+            cursor: pointer;
+            text-decoration: none;
+            margin-right: 10px;
+        }
+
+        .cancel-btn {
+            background: #e74c3c;
+            color: white;
+        }
+
+        .cancel-btn:hover {
+            background: #c0392b;
+        }
+
+        .print-btn {
+            background: #3498db;
+            color: white;
+        }
+
+        .print-btn:hover {
+            background: #217dbb;
+        }
+
+        /* ---------------- PRICE DISPLAY ---------------- */
+        .p,
+        .final-price {
+            text-align: right;
+            font-size: 14px;
+            margin: 5px 0;
+        }
+
+        .final-price span {
+            font-size: 18px;
+            color: #c0392b;
+        }
+
+        /* ---------------- PAGINATION ---------------- */
+        #paginationContainer {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .pageBtn {
+            padding: 7px 12px;
+            margin: 3px;
+            font-size: 13px;
+            border-radius: 5px;
+            border: 1px solid #3498db;
+            background: white;
+            cursor: pointer;
+            color: #3498db;
+            font-weight: bold;
+            transition: 0.25s ease;
+        }
+
+        .pageBtn:hover {
+            background: #3498db;
+            color: white;
+        }
+
+        .pageBtn.active {
+            background: #3498db;
+            color: white;
+        }
+
+        /* ---------------- MOBILE ---------------- */
+        @media (max-width: 768px) {
+
+            table th,
+            table td {
+                font-size: 12px;
+            }
+
+            table img {
+                width: 45px;
+                height: 45px;
+            }
+
+            .order-btn {
+                display: block;
+                margin: 5px 0;
+            }
+
+            #div {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }

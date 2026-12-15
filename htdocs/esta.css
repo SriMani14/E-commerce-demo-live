@@ -1,0 +1,179 @@
+/* ---------- GENERAL PAGE LAYOUT ---------- */
+body {
+    margin: 0;
+    padding: 0;
+    background: #f3f5fa;
+    font-family: 'Segoe UI', sans-serif;
+}
+h1{
+    text-align: center;
+}
+
+.main-content {
+    margin-left: 240px; /* because of nav.php sidebar */
+    padding: 25px;
+    min-height: 100vh;
+}
+
+/* ---------- PAGE TITLE ---------- */
+#move h1 {
+    font-size: 28px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* ---------- FILTER SECTION ---------- */
+#search {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 15px;
+}
+
+#search span {
+    font-weight: 600;
+    color: #333;
+}
+
+#search select,
+#search input[type="text"],
+#search input[type="date"] {
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    min-width: 180px;
+}
+
+#search #dateSubmit {
+    padding: 8px 14px;
+    background: #007bff;
+    border: none;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#search #dateSubmit:hover {
+    background: #0056b3;
+}
+
+/* ---------- PRODUCT TABLE ---------- */
+.productTable table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.productTable th {
+    
+    background: #ffffff;
+   
+    color: purple;
+    font-weight: bold;
+    padding: 12px;
+    border-bottom: 2px solid #ddd; 
+
+}
+
+.productTable td {
+    padding: 12px 15px;
+    text-align: center;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.productTable tr:hover {
+    background: #f7f9fc;
+}
+
+.productTable img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    border-radius: 5px;
+}
+
+.editBtn {
+    padding: 6px 12px;
+    font-size: 14px;
+}
+
+/* ---------- STOCK & SALES COLOR ---------- */
+.dates {
+    background-color: #ccd8ffff !important;
+    color: #003344;
+    font-weight: 600;
+    text-align: center;
+    padding: 6px 10px;
+}
+.totalstock-col {
+    background-color: #d1f7ff !important; 
+    color: #004466;                        
+    font-weight: 600;
+    text-align: center;                     
+    padding: 6px 10px;                      
+}
+
+.stock-col {
+    background: #fff7cc !important;
+    color: #7a6400;
+    font-weight: 600;
+}
+
+.sales-col {
+    background: #d4f8d4 !important;
+    color: #0a7b15;
+    font-weight: 600;
+}
+
+/* ---------- PAGINATION (CENTERED & BEAUTIFUL) ---------- */
+.pagination {
+    text-align: center;
+    margin: 25px 0;
+}
+
+.pagination .pageBtn {
+    display: inline-block;
+    margin: 0 5px;
+    padding: 8px 14px;
+    font-size: 14px;
+    border: 1px solid #007bff;
+    background: white;
+    color: #007bff;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.pagination .pageBtn:hover {
+    background: #007bff;
+    color: white;
+}
+
+.pagination .pageBtn.active {
+    background: #007bff;
+    color: white;
+    font-weight: bold;
+    border-color: #0056b3;
+}
+
+#back{
+      display: inline-block;
+  padding: 10px 20px;
+  background-color: #3498db;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  margin-bottom: 20px;
+
+}

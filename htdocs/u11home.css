@@ -1,0 +1,153 @@
+
+        body {
+            background:#f4f5fa;
+            margin:0;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        /* SIDEBAR */
+        #sidebarMenu {
+            position: fixed;
+            top: 0;
+            left: 0;
+            margin-top: 60px;
+            width: 220px;  
+            padding-top: 20px;
+            background: white;
+            box-shadow: 2px 0 10px rgba(0,0,0,0.25);
+            z-index: 1000;
+            height: 100vh;
+        }
+
+        #sidebarMenu .nav-link {
+            color: rgb(94, 80, 80);
+            font-size: 15px;
+            font-weight: 500;
+            padding: 12px 18px;
+            margin: 5px 0;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            transition: all 0.25s ease-in-out;
+        }
+
+        #sidebarMenu .nav-link:hover {
+            background: #4f4f4f;
+            color: #fff;
+            transform: translateX(6px);
+        }
+
+        #sidebarMenu .nav-link.current {
+            background: #6c63ff;
+            color: #fff;
+        }
+
+        #sidebarMenu ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        
+        .content-area {
+            margin-left: 230px; 
+            padding: 30px;
+            margin-top: 0px; 
+        }
+        .content-area .card {
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+ .card-body {
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Image wrapper to control image size */
+.product-img-wrapper {
+    width: 50%;
+    padding-top: 50%; 
+   
+}
+
+.product-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 200px;
+    height: 200px;
+    transition: transform 0.3s;
+}
+
+
+/* ================== PRODUCT CARD TEXT ================== */
+.product-card .card-body {
+    text-align: center; /* Center all text */
+}
+
+.product-card .total-price {
+    font-size: 16px;      /* Original Price font size */
+    color: #333333;       /* Dark gray color */
+    font-weight: 300;
+    
+}
+
+.product-card .discount {
+    font-size: 14px;      /* Discount font size */
+    color: red;           /* Red for discount */
+    font-weight: bold;
+
+}
+
+.product-card .total-price {
+    font-size: 18px;      /* Final price font size */
+    color: green;         /* Green for final price */
+    font-weight: bold;
+}
+.product-card .discount-price {
+    font-size: 15px;     
+            
+    font-weight: bold;
+
+}
+
+/* ================== PRODUCT DESCRIPTION ================== */
+.product-card .product-description {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    font-size: 10px;     
+    font-weight: 600;   
+    color: #222222;      
+    
+    text-align: center; 
+    min-height: 48px;   
+}
+.quantity-box {    
+
+    border: 2px solid #0d6efd;
+    border-radius: 6px;
+    font-size: 5px;
+    font-weight: 600;
+    color: #333;
+    text-align: center;
+
+    transition: 0.3s;
+}
+
+.quantity-box:focus {
+    border-color: #ff4d4d;
+    box-shadow: 0 0 5px rgba(255, 77, 77, 0.5);
+}
+
+.quantity-box::-webkit-inner-spin-button {
+    width: 20px;
+    height: 20px;
+}

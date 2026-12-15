@@ -1,0 +1,397 @@
+
+
+.modal {
+            display: none;
+
+            position: fixed;
+            margin-top: 25px;
+            margin-left: 25px;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+            transition: opacity 0.3s ease;
+            overflow-y: auto;
+        }
+
+        .modal-content {
+            background: #fff;
+            padding: 20px 30px;
+            border-radius: 10px;
+            width: 90%;
+            max-width: 1300px;
+            position: relative;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            animation: slideDown 0.3s ease-out;
+        }
+
+        .modal h3 {
+            margin-top: 0;
+            font-size: 1.5rem;
+        }
+
+        .modal-buttons {
+            display: flex;
+            justify-content: flex-end;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .modal-buttons button {
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            border: none;
+            font-weight: bold;
+        }
+
+        #saveChanges {
+            background-color: #28a745;
+            color: #fff;
+            margin-left: 325px;
+        }
+
+        #saveChanges:hover {
+            background-color: #218838;
+        }
+
+        #closeModal {
+            background-color: #ff4d4d;
+            color: #fff;
+            margin-left: 325px;
+        }
+
+        #closeModal:hover {
+            background-color: #e03b3b;
+        }
+#reset {
+    margin-left: 20px;
+    padding: 6px 14px;
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+#reset:hover {
+    background-color: #ff1a1a;
+}
+
+#reset:active {
+    transform: scale(0.96);
+}
+
+
+#list {
+    margin-top: 20px;
+    margin-left: 230px;
+}
+
+/* Pagination container */
+#pagination {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    /* space between buttons */
+    margin-top: 20px;
+}
+
+/* Pagination buttons */
+#pagination .page-btn {
+    padding: 6px 12px;
+    border: 1px solid #007BFF;
+    background-color: #fff;
+    color: #007BFF;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: all 0.2s;
+}
+
+/* Hover effect */
+#pagination .page-btn:hover:not(:disabled) {
+    background-color: #007BFF;
+    color: #fff;
+}
+
+/* Disabled button (current page) */
+#pagination .page-btn:disabled {
+    background-color: #007BFF;
+    color: #fff;
+    cursor: default;
+    opacity: 0.7;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+
+td {
+    border: 1px solid #ccc;
+    padding: 5px 2px;
+    text-align: center;
+
+}
+
+th {
+    background: #333;
+    color: #fff;
+    padding: 2px;
+    text-align: center;
+}
+
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Dark Background Overlay */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(3px);
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+/* Center Box */
+.modal-content {
+    width: 350px;
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px 25px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    animation: popup 0.25s ease-out;
+    text-align: center;
+}
+
+/* Popup animation */
+@keyframes popup {
+    from {
+        transform: translateY(-20px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Labels */
+.modal-content label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #333;
+    text-align: left;
+}
+
+/* Dropdowns */
+.modal-content select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #aaa;
+    margin-top: 5px;
+}
+
+/* Buttons */
+#saveChanges,
+#closeModal {
+    width: 48%;
+    padding: 10px 0;
+    border: none;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+#saveChanges {
+    background: #28a745;
+    color: white;
+}
+
+#closeModal {
+    background: #dc3545;
+    color: white;
+}
+
+#saveChanges:hover {
+    background: #1e7e34;
+}
+
+#closeModal:hover {
+    background: #b52a35;
+}
+
+
+.view-btn,
+.edit-btn {
+    background: none;
+    
+    border: none;
+    
+    padding: px 6px;
+    
+    cursor: pointer;
+     font-size: 18px;
+        transition: color 0.2s, transform 0.2s;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    
+}
+
+.view-btn {
+    color: #0d6efd;
+
+}
+
+.edit-btn {
+    color: #ffc107;
+
+}
+
+
+.view-btn:hover {
+    color: #0b5ed7;
+
+    transform: scale(1.2);
+
+}
+
+.edit-btn:hover {
+    color: #e0a800;
+
+    transform: scale(1.2);
+}
+
+.view-btn:active {
+    color: #084298;
+    transform: scale(1);
+}
+
+.edit-btn:active {
+    color: #c69500;
+    transform: scale(1);
+}
+
+.delete-btn {
+    background: none;
+    
+    border: none;
+    padding: 4px 6px;
+    
+    cursor: pointer;
+    
+    font-size: 18px;
+    
+    color: #dc3545;
+    transition: color 0.2s, transform 0.2s;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.delete-btn:hover {
+    color: #a71d2a;
+    
+    transform: scale(1.2);
+}
+
+.delete-btn:active {
+    color: #7f121d;
+    transform: scale(1);
+}
+
+.status {
+    padding: 5px 10px;
+    border-radius: 5px;
+    color: #fff;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.status.pending {
+    background-color: #f0ad4e;
+}
+
+.status.delivered {
+    background-color: #5cb85c;
+}
+
+.status.rejected {
+    background-color: #d9534f;
+}
+
+.payment {
+    padding: 5px 10px;
+    border-radius: 5px;
+    color: #fff;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.payment.Pending {
+    background-color: #f0ad4e;
+    /* yellow */
+}
+
+.payment.Paid {
+    background-color: #5cb85c;
+    /* green */
+}
+
+/* Filter container */
+#filter {
+    margin: 20px 0;
+    display: flex;
+    gap: 15px;
+    /* space between dropdowns */
+    align-items: center;
+    margin-left: 250px;
+    /* same as your table offset */
+}
+
+/* Filter labels (optional, if you want labels) */
+#filter label {
+    font-weight: bold;
+    color: #333;
+    margin-right: 5px;
+}
+
+
+#filter select {
+    padding: 8px 12px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    font-size: 14px;
+    color: #333;
+    cursor: pointer;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+
+#filter select:hover,
+#filter select:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+    outline: none;
+}

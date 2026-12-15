@@ -1,0 +1,113 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f6fa;
+    color: #333;
+}
+/* --- Container --- */
+.container,
+form {
+    max-width: 400px; 
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Headings --- */
+.container h2,
+form h1,
+form h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2f3640;
+    font-size: 22px;
+}
+
+/* --- Form labels --- */
+form label {
+    display: block;
+    font-weight: bold;
+    margin-top: 12px;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+/* --- Inputs, selects, and file fields --- */
+form input[type="text"],
+form input[type="number"],
+form select,
+form input[type="file"] {
+    width: 100%;
+    padding: 6px 10px;
+    border: 1px solid #dcdde1;
+    border-radius: 5px;
+    font-size: 14px;
+    margin-bottom: 8px;
+    transition: border-color 0.3s;
+}
+
+form input[type="text"]:focus,
+form input[type="number"]:focus,
+form select:focus {
+    border-color: #0097e6;
+    outline: none;
+}
+
+/* --- Button --- */
+button {
+    background-color: #28a745;
+    color: #fff;
+    padding: 8px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 12px;
+    width: 100%;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #40739e;
+}
+
+/* --- Message text --- */
+#message {
+    margin-top: 12px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* --- Image preview --- */
+img {
+    margin-top: 8px;
+    border-radius: 5px;
+    border: 1px solid #dcdde1;
+    max-width: 120px; 
+}
+
+/* --- Links --- */
+a {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 13px;
+    text-decoration: none;
+    color: #0097e6;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+

@@ -1,0 +1,299 @@
+/* ===========================
+   General Page Layout
+   =========================== */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fa;
+    margin: 0;
+    color: #333;
+    
+}
+
+#reset {
+    margin-left: 20px;
+    padding: 6px 14px;
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+#reset:hover {
+    background-color: #ff1a1a;
+}
+
+#reset:active {
+    transform: scale(0.96);
+}
+
+
+#move {
+    margin-left: 220px; /* adjust if sidebar width changes */
+    padding: 40px;
+    min-height: 100vh;
+    background-color: #f9f9f9;
+    box-sizing: border-box;
+}
+
+/* Page Heading */
+h2 {
+    text-align: center;
+    color: #0056b3;
+    margin-bottom: -20px;
+    font-size: 24px;
+}
+
+/* ===========================
+   Form Styling
+   =========================== */
+form#addform {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    max-width: 800px;
+    margin: 0 auto 30px auto;
+}
+
+form#addform label {
+    font-weight: bold;
+    min-width: 120px;
+}
+
+form#addform select,
+form#addform input[type="text"] {
+    padding: 8px 12px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 180px;
+}
+
+form#addform input[type="submit"] {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    font-size: 14px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+form#addform input[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+#filters{
+    
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    
+    background: #ffffff;
+    padding: 20px 0px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    max-width: 1000px;
+    margin: 0 auto 30px auto;
+}
+#cat,#subcat{
+    border-radius: 5px;
+    width:150px ;
+        border: 1px solid #ccc;
+}
+#filters span{
+     font-weight: bold;
+    padding: 10px;
+}
+#filters input[type="text"]{
+    width: 150px;
+}
+
+#filters select{
+   padding: 5px 0px;
+}
+#filters select:hover {
+    border-color: #6c63ff;
+}
+
+/* Focus effect */
+#filters select:focus {
+    border-color: #6c63ff;
+    outline: none;
+    box-shadow: 0 0 6px rgba(108, 99, 255, 0.4);
+}
+
+/* Hover/selected option appearance (supported in most browsers) */
+#filters select option:hover
+ {
+    background-color:red;
+    color: #000;    
+}
+/* ===========================
+   Table Styling
+   =========================== */
+   #contentArea{
+    margin-top:-20px;
+   }
+#subtable {
+      
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+    border-collapse: separate; /* allow row-only borders */
+    border-spacing: 0; /* remove gap */
+    background-color: #ffffff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+#subtable th {
+    background: #ffffff;
+    color: purple;
+    font-weight: bold;
+    padding: 12px;
+    border-bottom: 2px solid #ddd; /* header bottom line only */
+}
+
+/* Data Cells */
+#subtable td {
+    padding: 12px;
+    border-bottom: 1px solid #e2e2e2; /* only horizontal lines */
+}
+
+/* Remove vertical borders */
+#subtable th,
+#subtable td {
+    border-left: none !important;
+    border-right: none !important;
+}
+
+/* Hover effect only for rows */
+#subtable tr:hover td {
+      background: #757575;
+    color: #fff;
+    transform: translateX(6px);
+    transition: all 0.25s ease-in-out;
+    transform: translateX(6px);
+}
+
+/* Keep TH normal, no movement */
+#subtable th,
+#subtable th:hover {
+    background-color: white !important;
+    color: purple !important;
+    transform: none !important;
+}
+
+/* ===========================
+   Buttons (Edit, Delete)
+   =========================== */
+button {
+    border: none;
+    color: #fff;
+    padding: 6px 12px;
+    font-size: 13px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin: 2px;
+}
+.deleteBtn{
+        border-radius: 4px;
+
+}
+button:hover {
+    transform: scale(1.05);
+}
+
+.editBtn {
+    text-decoration: none;
+    color: #e6f0ff;
+    background-color: #007bff;
+    padding: 5px 8px;
+    border-radius: 5px;
+}
+
+.editBtn:hover {
+    background-color: hsl(219, 100%, 45%);
+        transform: scale(1.05);
+
+}
+
+.deleteBtn {
+    background-color: #dc3545;
+}
+
+.deleteBtn:hover {
+    background-color: #c82333;
+}
+
+/* ===========================
+   Pagination
+   =========================== */
+#pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin: 25px 0;
+}
+
+.pageBtn {
+    background-color: #007bff;
+    border: 1px solid #007bff;
+    color: #fff;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.2s ease;
+}
+
+.pageBtn:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+
+.pageBtn.active {
+    background-color: #081e36;
+    border-color: #ebf0f5;
+    font-weight: bold;
+    pointer-events: none;
+}
+
+/* ===========================
+   Search Box
+   =========================== */
+#searchWrapper {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+#searchWrapper label {
+    margin-right: 5px;
+}
+
+#searchbox {
+    padding: 6px 10px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.container{
+    margin-top: -30px;
+}

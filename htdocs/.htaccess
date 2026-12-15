@@ -1,0 +1,7 @@
+DirectoryIndex index.php
+Options -Indexes
+
+# Never serve database dumps or notes if they are uploaded by mistake
+<FilesMatch "\.(sql|md|txt|bak|zip)$">
+    Require all denied
+</FilesMatch>

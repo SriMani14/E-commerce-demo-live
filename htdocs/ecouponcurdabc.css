@@ -1,0 +1,233 @@
+/* Page layout */
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Container for content beside the nav */
+        .content {
+            margin-left: 220px;
+            /* Matches nav width */
+            padding: 20px;
+        }
+
+        /* Title styling */
+        h2 {
+            margin-left: 220px;
+            margin-top: 20px;
+            font-size: 26px;
+        }
+
+        /* Table styling */
+        table {
+            width: calc(100% - 240px);
+            /* full width minus nav and spacing */
+            border-collapse: collapse;
+            background: #fff;
+            margin-left: 230px;
+            /* align with nav */
+            margin-top: 20px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            border-radius: 6px;
+            overflow: hidden;
+        }
+
+        /* Table header */
+        th {
+            background: #333;
+            color: #fff;
+            padding: 12px;
+            font-size: 14px;
+            letter-spacing: 0.5px;
+        }
+
+        /* Table rows */
+        td {
+            padding: 5px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        /* Row hover */
+        tr:hover td {
+            background: #f0f0f0;
+        }
+
+        /* Buttons */
+        /* Reusable button base style */
+        .btn {
+            padding: 6px 14px;
+            border-radius: 5px;
+            border: none;
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: bold;
+            text-decoration: none;
+            display: inline-block;
+            
+            color: #fff;
+        }
+
+        /* Edit button */
+        #edit {
+            background: #3498db;
+        }
+
+        #del {
+            background: #e74c3c;
+        }
+
+
+        #edit:hover {
+            background: #2980b9;
+        }
+
+        /* Delete button */
+
+
+        #del:hover {
+            background: #c0392b;
+        }
+
+        h2 {
+            text-align: center;
+
+        }
+
+
+        a.a {
+
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #3498db;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s, transform 0.2s;
+            margin-top: 20px;
+        }
+
+
+        a.a:hover {
+            background-color: #2980b9;
+            transform: translateY(-2px);
+        }
+
+        /* Pagination container */
+        .pagination {
+            margin-left: 230px;
+            /* align with table */
+            margin-top: 15px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px;
+        }
+
+        /* Pagination buttons */
+        .pagination button {
+            background-color: #3498db;
+            color: #fff;
+            border: none;
+            padding: 6px 12px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .pagination button:hover {
+            background-color: #2980b9;
+        }
+
+        /* Active page button */
+        .pagination button[style*="font-weight:bold"] {
+            background-color: #2ecc71;
+            color: #fff;
+        }
+
+        /* Disabled buttons (optional) */
+        .pagination button:disabled {
+            background-color: #ccc;
+            cursor: not-allowed;
+        }
+
+        #filtermove {
+            margin-left: 230px;
+        }
+
+        /* Filter container */
+        #filtermove {
+            margin-left: 230px;
+            /* align with table */
+            margin-bottom: 20px;
+            padding: 15px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            align-items: center;
+        }
+
+        /* Labels */
+        #filtermove label {
+            font-weight: bold;
+            margin-right: 5px;
+        }
+
+        /* Input fields */
+        #filtermove input[type="text"],
+        #filtermove input[type="date"],
+        #filtermove select {
+            padding: 6px 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 14px;
+            min-width: 120px;
+        }
+
+        /* Submit buttons */
+        #datesubmit {
+            padding: 6px 15px;
+            border: none;
+            border-radius: 4px;
+            background-color: #3498db;
+            color: #fff;
+            font-weight: bold;
+            cursor: pointer;
+            
+        }
+
+        #datesubmit:hover {
+            background-color: #2980b9;
+            transform: translateY(-2px);
+        }
+
+        /* Optional: spacing for h3 inside filter */
+        #datesubmit h3 {
+            margin: 0 10px 0 0;
+            font-size: 16px;
+        }
+
+        
+#reset {
+    margin-left: 20px;
+    padding: 6px 14px;
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+#reset:hover {
+    background-color: #ff1a1a;
+}
+
+#reset:active {
+    transform: scale(0.96);
+}
